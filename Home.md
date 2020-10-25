@@ -19,3 +19,5 @@
 `Initial Release`: 09/09/2020
 
 ## Welcome to the Lucifer Wiki
+### [Setup](https://github.com/Skiller9090/Lucifer/wiki/Setup) - Find information on setting up lucifer...
+### [Commands](https://github.com/Skiller9090/Lucifer/wiki/Commands) - Find commands on lucifer
