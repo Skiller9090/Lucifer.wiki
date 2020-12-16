@@ -15,3 +15,4 @@
 ## Welcome to the Lucifer Wiki
 - ### [Setup](https://github.com/Skiller9090/Lucifer/wiki/Setup) - Find information on setting up lucifer...
 - ### [Commands](https://github.com/Skiller9090/Lucifer/wiki/Commands) - Find commands on lucifer
+- ### [Modules](https://github.com/Skiller9090/Lucifer/wiki/Modules) - Find Modules on lucifer
