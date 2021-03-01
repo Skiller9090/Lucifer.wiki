@@ -13,6 +13,13 @@
 `Initial Release`: 09/09/2020
 
 ## Welcome to the Lucifer Wiki
-- ### [Setup](https://github.com/Skiller9090/Lucifer/wiki/Setup) - Find information on setting up lucifer...
+- ### [Setup](https://github.com/Skiller9090/Lucifer/wiki/Setup)            - Find information on setting up lucifer
+
 - ### [Commands](https://github.com/Skiller9090/Lucifer/wiki/Commands) - Find commands on lucifer
-- ### [Modules](https://github.com/Skiller9090/Lucifer/wiki/Modules) - Find Modules on lucifer
+
+- ### [Modules](https://github.com/Skiller9090/Lucifer/wiki/Modules)      - Find Modules on lucifer
+
+- ### [Java](https://github.com/Skiller9090/Lucifer/wiki/Java)              - Find how to use lucifer's Java Integration
+
+- ### [Reports](https://github.com/Skiller9090/Lucifer/wiki/Reports)       - Find how to use lucifer's Report System
+
