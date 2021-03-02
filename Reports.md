@@ -16,6 +16,6 @@ These reports are auto-generated through the use of `LMI.Reports` extension. The
 
   #### Example Images Below:
 
-  ![startHTMLReporting](.\assets\startHTMLReporting.png)
+  ![startHTMLReporting](https://raw.githubusercontent.com/wiki/Skiller9090/Lucifer/assets/startHTMLReporting.png)
 
-![HTMLReportOutput](.\assets\HTMLReportOutput.png)
+![HTMLReportOutput](https://raw.githubusercontent.com/wiki/Skiller9090/Lucifer/assets/HTMLReportOutput.png)
